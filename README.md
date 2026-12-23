@@ -36,28 +36,6 @@
   <img src="https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,docker,gcp&theme=dark" alt="Core orbit: Python, TypeScript, React, Next.js, FastAPI, Docker, Google Cloud" loading="lazy" />
 </p>
 
-<!-- ────────────────────────── THE MATRIX ────────────────────────── -->
-
-<h2 align="center">THE MATRIX</h2>
-
-```bash
-fahad@origin:~$ whoami
-AI Architect · Full-Stack Developer · Digital Craftsman
-
-fahad@origin:~$ cat mission.txt
-Turn ideas into scalable, production-ready digital products.
-
-fahad@origin:~$ ls /focus
-AI/  full-stack/  scalable-apis/  cloud/  always-learning/
-
-fahad@origin:~$ ./ship.sh --daily
-[ok] keep building
-[ok] keep learning
-[ok] keep shipping
-```
-
-<p align="center"><sub>System note: this page has no scripts. The Matrix runs in your head.</sub></p>
-
 <!-- ────────────────────────── THE NEBULA ────────────────────────── -->
 
 <h2 align="center">THE NEBULA</h2>
@@ -112,21 +90,6 @@ fahad@origin:~$ ./ship.sh --daily
 | ☀️ **Now** | Building scalable web platforms and AI-powered applications |
 | 🌙 **Next** | Smarter AI systems and clean cloud architecture |
 | 🪐 **Open to** | Collaboration on useful, real-world products |
-
-<!-- ─────────────────────── DIGITAL GARDEN ──────────────────────── -->
-
-<h2 align="center">DIGITAL GARDEN</h2>
-
-<p align="center"><code>projects grow here // midnight to sunrise</code></p>
-
-| Seed | Repo | Stage |
-| :---: | :--- | :--- |
-| 🌱 | [gamesiteonline](https://github.com/gamesiteonline) | `🌱 ──── · ──── ·` |
-| 🌿 | [Abby's birthday](https://github.com/gamesiteonline/Abby-s-birthday-) | `🌱 ──── 🌿 ──── ·` |
-| 🌳 | [AI](https://github.com/gamesiteonline/AI) | `🌱 ──── 🌿 ──── 🌳` |
-| ⚡ | [GAME SITE ONLINE](https://gamesiteonline1.pythonanywhere.com) | `🌱 ──── 🌿 ──── 🌳 ──── ✨` |
-
-<p align="center"><sub>Vines connect the repos. Hover on the links to see where they lead.</sub></p>
 
 <!-- ───────────────────────── THE TIMELINE ──────────────────────── -->
 
