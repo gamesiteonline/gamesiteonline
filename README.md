@@ -4,11 +4,13 @@
      The garden grows at midnight. You found the source. Say hi.
      ═══════════════════════════════════════════════════════════════════ -->
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:7c3aed&height=250&section=header&text=FAHAD&fontSize=80&fontColor=00d4aa&animation=twinkling&fontAlignY=36&desc=AI%20ARCHITECT%20%C2%B7%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=60" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f5f7ff,50:c7d2fe,100:7c3aed&height=250&section=header&text=FAHAD&fontSize=80&fontColor=1a1b3a&animation=twinkling&fontAlignY=36&desc=AI%20ARCHITECT%20%C2%B7%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=60" />
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:7c3aed&height=250&section=header&text=FAHAD&fontSize=80&fontColor=00d4aa&animation=twinkling&fontAlignY=36&desc=AI%20ARCHITECT%20%C2%B7%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=60" alt="Fahad, AI Architect and Full-Stack Developer" width="100%" loading="lazy" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gamesiteonline/gamesiteonline/main/assets/hero-light.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gamesiteonline/gamesiteonline/main/assets/hero-dark.svg" />
+    <img src="https://raw.githubusercontent.com/gamesiteonline/gamesiteonline/main/assets/hero-dark.svg" alt="Fahad, AI Architect and Full-Stack Developer. A starry space banner with mint and purple light." width="100%" loading="lazy" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=700&color=00D4AA&center=true&vCenter=true&width=600&lines=AI+Architect;Digital+Craftsman;Full-Stack+Engineer;Systems+Thinker;Always+Shipping" alt="Animated roles: AI Architect, Digital Craftsman, Full-Stack Engineer, Systems Thinker, Always Shipping" loading="lazy" />
