@@ -1,129 +1,185 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=230&section=header&text=FAHAD&fontSize=72&fontColor=2ea043&animation=twinkling&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20%7C%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=62" width="100%"/>
-</p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=900&color=2ea043&center=true&vCenter=true&width=850&height=55&lines=Software+Engineer+%F0%9F%92%BB;AI+%7C+Full-Stack+%7C+Cloud+%E2%98%81%EF%B8%8F;Building+Cool+Digital+Experiences+%F0%9F%9A%80;Welcome+to+my+GitHub+%F0%9F%91%8B" alt="Typing Animation"/>
-</p><p align="center">
-  <img src="https://raw.githubusercontent.com/saadeghi/saadeghi/master/dino.gif" width="100%" alt="Animated space scene with moving stars"/>
-</p><p align="center">
-  <img src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=gamesiteonline&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" width="100%" alt="Moving stars and activity animation"/>
-</p><p align="center">
-  <img src="https://img.shields.io/badge/Explore%20the%20Solar%20System-2ea043?style=for-the-badge&logo=rocket&logoColor=white"/>
-</p><p align="center">
-  <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/main/assets/solar-system.gif" width="100%" alt="Animated solar system with planets orbiting the Sun"/>
-</p><p align="center">
-  <strong>👋 Welcome to my GitHub profile!</strong><br/>
-  <sub>Explore my projects, technologies, and journey as a software engineer.</sub>
-</p><p align="center">
-  <img src="https://komarev.com/ghpvc/?username=gamesiteonline&label=PROFILE%20VIEWS&color=2ea043&style=for-the-badge"/>
-</p>---
+<!-- ═══════════════════════════════════════════════════════════════════
+     F A H A D  //  ACCESS: ROOT  //  STATUS: BUILDING  //  SHIP IT
+     0x46 0x41 0x48 0x41 0x44
+     The garden grows at midnight. You found the source. Say hi.
+     ═══════════════════════════════════════════════════════════════════ -->
 
-👨‍💻 About Me
-
-Hey, I’m Fahad — a Software Engineer who enjoys turning ideas into scalable, production-ready digital experiences.
-
-I work across:
-
-- 🧠 Artificial Intelligence & LLM integration
-- ⚙️ Full-stack application development
-- 🏗️ System architecture & scalable APIs
-- 🎨 Modern frontend experiences
-- ☁️ Cloud infrastructure & deployment
-- 🔥 Trying new things and always learning
-
-«💡 Building software that’s useful, powerful, scalable, and fun to work with.»
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:7c3aed&height=250&section=header&text=FAHAD&fontSize=80&fontColor=00d4aa&animation=twinkling&fontAlignY=36&desc=AI%20ARCHITECT%20%C2%B7%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=60" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:f5f7ff,50:c7d2fe,100:7c3aed&height=250&section=header&text=FAHAD&fontSize=80&fontColor=1a1b3a&animation=twinkling&fontAlignY=36&desc=AI%20ARCHITECT%20%C2%B7%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=60" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b3a,100:7c3aed&height=250&section=header&text=FAHAD&fontSize=80&fontColor=00d4aa&animation=twinkling&fontAlignY=36&desc=AI%20ARCHITECT%20%C2%B7%20FULL-STACK%20DEVELOPER&descSize=18&descAlignY=60" alt="Fahad, AI Architect and Full-Stack Developer" width="100%" loading="lazy" />
+</picture>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=700&color=8b949e&center=true&vCenter=true&width=850&height=35&lines=IDEA+%E2%86%92+DESIGN+%E2%86%92+CODE+%E2%86%92+TEST+%E2%86%92+DEPLOY+%E2%86%92+IMPROVE" alt="Development Animation"/>
-</p>---
-
-🔭 What I'm Currently Working On
-
-<table>
-<tr>
-<td width="50%">🚀 Building
-
-- Scalable web platforms
-- AI-powered applications
-- Modern full-stack systems
-- Useful real-world software
-
-</td>
-<td width="50%">🧠 Exploring
-
-- Artificial Intelligence
-- LLM orchestration
-- Cloud architecture
-- Advanced system design
-
-</td>
-</tr>
-</table>---
-
-⚡ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp,react,nextjs,flutter,tailwind,nodejs,django,fastapi,laravel,postgres,mongodb,supabase,docker,gcp,vercel&perline=7"/>
-</p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&pause=650&color=2ea043&center=true&vCenter=true&width=850&height=35&lines=PYTHON+%7C+TYPESCRIPT+%7C+JAVASCRIPT+%7C+JAVA+%7C+C%2B%2B;REACT+%7C+NEXT.JS+%7C+FLUTTER+%7C+TAILWIND;NODE.JS+%7C+DJANGO+%7C+FASTAPI+%7C+LARAVEL;POSTGRESQL+%7C+MONGODB+%7C+SUPABASE;DOCKER+%7C+GOOGLE+CLOUD+%7C+VERCEL" alt="Tech Animation"/>
-</p>---
-
-📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=gamesiteonline&show_icons=true&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=0d1117&count_private=true" width="49%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=gamesiteonline&theme=tokyonight&hide_border=true&border=2EA043&fire=2EA043&ring=2EA043&background=0d1117" width="49%"/>
-</p><p align="center">
-  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=gamesiteonline&layout=compact&theme=tokyonight&title_color=2ea043&icon_color=2ea043&hide_border=true&bg_color=0d1117&langs_count=8" width="49%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=gamesiteonline&theme=tokyonight" width="49%"/>
-</p>---
-
-📈 Contribution Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake"/>
-</p><p align="center">
-  <img src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=gamesiteonline&bg_color=0d1117&color=2ea043&line=2ea043&point=c9d1d9&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph"/>
-</p>---
-
-🎮 GAME SITE ONLINE
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=120&text=GAME%20SITE%20ONLINE&fontSize=40&fontColor=2ea043&animation=twinkling" width="100%"/>
-</p><p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=900&color=2ea043&center=true&vCenter=true&width=800&height=45&lines=GAMES+%7C+TECHNOLOGY+%7C+REVIEWS+%7C+UPDATES;POWERED+BY+PASSION+%F0%9F%8E%AE;BUILDING+THE+NEXT+LEVEL..." alt="Game Site Online"/>
-</p>---
-
-🌐 Connect With Me
-
-<p align="center"><a href="https://gamesiteonline1.pythonanywhere.com">
-<img src="https://img.shields.io/badge/Portfolio-2ea043?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a><a href="https://github.com/gamesiteonline">
-<img src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white"/>
-</a><a href="mailto:gamesiteonlinetz@gmail.com">
-<img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a></p>---
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=2ea043&center=true&vCenter=true&width=850&height=45&lines=KEEP+BUILDING.;KEEP+LEARNING.;KEEP+SHIPPING.+%F0%9F%9A%80" alt="Closing Animation"/>
-</p><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0d1117&height=150&section=footer&text=FAHAD%20%7C%20GAME%20SITE%20ONLINE&fontSize=28&fontColor=2ea043&animation=twinkling" width="100%"/>
-</p><p align="center">
-  <sub>⚡ Made with code • Built with passion • Always learning</sub>
-</p><p align="center">
-  <strong>Thanks for visiting! ⭐ Feel free to explore, connect, and collaborate.</strong>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2400&pause=700&color=00D4AA&center=true&vCenter=true&width=600&lines=AI+Architect;Digital+Craftsman;Full-Stack+Engineer;Systems+Thinker;Always+Shipping" alt="Animated roles: AI Architect, Digital Craftsman, Full-Stack Engineer, Systems Thinker, Always Shipping" loading="lazy" />
 </p>
 
-<!--
-**gamesiteonline/gamesiteonline** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://gamesiteonline1.pythonanywhere.com"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=googlechrome&logoColor=00d4aa&labelColor=1a1b3a" alt="Portfolio" loading="lazy" /></a>
+  <a href="https://github.com/gamesiteonline"><img src="https://img.shields.io/badge/GITHUB-0d1117?style=for-the-badge&logo=github&logoColor=00d4aa&labelColor=1a1b3a" alt="GitHub" loading="lazy" /></a>
+  <a href="mailto:gamesiteonlinetz@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d1117?style=for-the-badge&logo=gmail&logoColor=00d4aa&labelColor=1a1b3a" alt="Email" loading="lazy" /></a>
+</p>
 
-Here are some ideas to get you started:
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00d4aa,50:7c3aed,100:00d4aa&height=3&section=header" width="100%" alt="" loading="lazy" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- ─────────────────────────── THE VOID ─────────────────────────── -->
+
+<h2 align="center">THE VOID</h2>
+
+<p align="center"><code>signal acquired // something is moving out there</code></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:000000&height=90&section=header&text=%E2%97%8E%20%C2%B7%20%E2%97%8E%20%C2%B7%20%E2%97%8E&fontSize=34&fontColor=00d4aa&animation=twinkling" width="100%" alt="Orbiting lights in deep space" loading="lazy" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,typescript,react,nextjs,fastapi,docker,gcp&theme=dark" alt="Core orbit: Python, TypeScript, React, Next.js, FastAPI, Docker, Google Cloud" loading="lazy" />
+</p>
+
+<!-- ────────────────────────── THE MATRIX ────────────────────────── -->
+
+<h2 align="center">THE MATRIX</h2>
+
+```bash
+fahad@origin:~$ whoami
+AI Architect · Full-Stack Developer · Digital Craftsman
+
+fahad@origin:~$ cat mission.txt
+Turn ideas into scalable, production-ready digital products.
+
+fahad@origin:~$ ls /focus
+AI/  full-stack/  scalable-apis/  cloud/  always-learning/
+
+fahad@origin:~$ ./ship.sh --daily
+[ok] keep building
+[ok] keep learning
+[ok] keep shipping
+```
+
+<p align="center"><sub>System note: this page has no scripts. The Matrix runs in your head.</sub></p>
+
+<!-- ────────────────────────── THE NEBULA ────────────────────────── -->
+
+<h2 align="center">THE NEBULA</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,35:1a1b3a,70:7c3aed,100:00d4aa&height=140&section=header&text=ABOUT%20ME&fontSize=38&fontColor=ffffff&desc=AI%20%C2%B7%20FULL-STACK%20%C2%B7%20APIS%20%C2%B7%20CLOUD%20%C2%B7%20DESIGN&descSize=15&descAlignY=70" width="100%" alt="About Fahad: AI, full-stack, APIs, cloud, design" loading="lazy" />
+</p>
+
+| | |
+| :---: | :--- |
+| 🧠 | **AI and LLM integration** |
+| ⚙️ | **Full-stack application development** |
+| 🏗️ | **System architecture and scalable APIs** |
+| ☁️ | **Cloud infrastructure and deployment** |
+| 🔥 | **Always learning and trying new things** |
+
+<!-- ─────────────────────── MISSION CONTROL ─────────────────────── -->
+
+<h2 align="center">MISSION CONTROL</h2>
+
+<p align="center"><code>telemetry // current projects</code></p>
+
+| ⚡ Mission | Orbit | Progress |
+| :--- | :---: | :--- |
+| Scalable web platforms | `▲` | `█████████░` 90% |
+| AI-powered applications | `▲` | `████████░░` 80% |
+| Modern full-stack systems | `▲` | `████████░░` 80% |
+| Useful real-world software | `▲` | `███████░░░` 70% |
+
+**Exploring next:** Artificial intelligence · LLM orchestration · Cloud architecture · Advanced system design
+
+<!-- ─────────────────────── TECH CONSTELLATION ──────────────────── -->
+
+<h2 align="center">TECH CONSTELLATION</h2>
+
+<p align="center"><code>connected nodes // the stack that ships</code></p>
+
+| Core | Web | Backend |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=python,typescript,javascript,java,cpp" alt="Python, TypeScript, JavaScript, Java, C++" loading="lazy" /> | <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind" alt="React, Next.js, Flutter, Tailwind" loading="lazy" /> | <img src="https://skillicons.dev/icons?i=nodejs,django,fastapi,laravel" alt="Node.js, Django, FastAPI, Laravel" loading="lazy" /> |
+| **Data** | **Cloud** | **Design** |
+| <img src="https://skillicons.dev/icons?i=postgres,mongodb,supabase" alt="PostgreSQL, MongoDB, Supabase" loading="lazy" /> | <img src="https://skillicons.dev/icons?i=docker,gcp,vercel" alt="Docker, Google Cloud, Vercel" loading="lazy" /> | <img src="https://skillicons.dev/icons?i=figma,git,github" alt="Figma, Git, GitHub" loading="lazy" /> |
+
+<!-- ────────────────────── THE OBSERVATORY ─────────────────────── -->
+
+<h2 align="center">THE OBSERVATORY</h2>
+
+<p align="center"><code>current focus // watch the sky</code></p>
+
+| Body | Meaning |
+| :---: | :--- |
+| ☀️ **Now** | Building scalable web platforms and AI-powered applications |
+| 🌙 **Next** | Smarter AI systems and clean cloud architecture |
+| 🪐 **Open to** | Collaboration on useful, real-world products |
+
+<!-- ─────────────────────── DIGITAL GARDEN ──────────────────────── -->
+
+<h2 align="center">DIGITAL GARDEN</h2>
+
+<p align="center"><code>projects grow here // midnight to sunrise</code></p>
+
+| Seed | Repo | Stage |
+| :---: | :--- | :--- |
+| 🌱 | [gamesiteonline](https://github.com/gamesiteonline) | `🌱 ──── · ──── ·` |
+| 🌿 | [Abby's birthday](https://github.com/gamesiteonline/Abby-s-birthday-) | `🌱 ──── 🌿 ──── ·` |
+| 🌳 | [AI](https://github.com/gamesiteonline/AI) | `🌱 ──── 🌿 ──── 🌳` |
+| ⚡ | [GAME SITE ONLINE](https://gamesiteonline1.pythonanywhere.com) | `🌱 ──── 🌿 ──── 🌳 ──── ✨` |
+
+<p align="center"><sub>Vines connect the repos. Hover on the links to see where they lead.</sub></p>
+
+<!-- ───────────────────────── THE TIMELINE ──────────────────────── -->
+
+<h2 align="center">THE TIMELINE</h2>
+
+<p align="center"><code>the road so far // no dates, only direction</code></p>
+
+| Step | Chapter | What happened |
+| :---: | :--- | :--- |
+| `01` | **Learn** | Fell in love with code and systems |
+| `02` | **Build** | Made apps, APIs, and interfaces |
+| `03` | **Ship** | Put real products in front of real people |
+| `04` | **Scale** | Chasing AI, the cloud, and better design |
+
+<!-- ───────────────────────── LIVE SIGNAL ───────────────────────── -->
+
+<h2 align="center">LIVE SIGNAL</h2>
+
+<p align="center"><code>github telemetry // stats</code></p>
+
+<p align="center">
+  <img src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=gamesiteonline&show_icons=true&theme=tokyonight&title_color=00d4aa&icon_color=7c3aed&text_color=c9d1d9&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" alt="Fahad's GitHub stats" width="49%" loading="lazy" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=gamesiteonline&theme=tokyonight&hide_border=true&border=7C3AED&fire=00D4AA&ring=00D4AA&background=0d1117&currStreakLabel=00D4AA&sideLabels=c9d1d9&dates=8b949e" alt="Fahad's GitHub streak" width="49%" loading="lazy" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=gamesiteonline&bg_color=0d1117&color=00d4aa&line=7c3aed&point=c9d1d9&area=true&area_color=7c3aed&hide_border=true&title_color=00d4aa" alt="Fahad's GitHub activity graph" width="100%" loading="lazy" />
+</p>
+
+<!-- ─────────────────────── GAME SITE ONLINE ────────────────────── -->
+
+<h2 align="center">GAME SITE ONLINE</h2>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:1a1b3a,100:7c3aed&height=120&section=header&text=GAME%20SITE%20ONLINE&fontSize=40&fontColor=00d4aa&animation=twinkling" width="100%" alt="Game Site Online" loading="lazy" />
+</p>
+
+<p align="center">
+  <a href="https://gamesiteonline1.pythonanywhere.com"><img src="https://img.shields.io/badge/PLAY%20NOW-00d4aa?style=for-the-badge&logo=googlechrome&logoColor=0d1117" alt="Play Game Site Online" loading="lazy" /></a>
+  <a href="mailto:gamesiteonlinetz@gmail.com"><img src="https://img.shields.io/badge/SAY%20HI-7c3aed?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email Fahad" loading="lazy" /></a>
+</p>
+
+<p align="center"><strong>Games · Technology · Reviews · Updates</strong></p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00d4aa,50:7c3aed,100:00d4aa&height=3&section=header" width="100%" alt="" loading="lazy" />
+
+<p align="center"><em>Keep building. Keep learning. Keep shipping. 🚀</em></p>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     EASTER EGGS
+     0x46 0x41 0x48 0x41 0x44  // F A H A D
+     "The best way to predict the future is to ship it." (probably)
+     climb the tree: gamesiteonline
+     seed: 0x5F3759DF
+     if you read this, the garden remembers you. 🌱
+     ═══════════════════════════════════════════════════════════════════ -->
